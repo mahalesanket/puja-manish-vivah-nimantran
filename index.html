@@ -6,6 +6,8 @@
   <title>पुजा &amp; मनिष — शुभ मंगल विवाह</title>
 
   <!-- Google Fonts: Cinzel, Cormorant Garamond, and Montserrat -->
+  <link rel="preload" as="image" href="images/front_page.webp" />
+  <link rel="preload" as="image" href="images/ganpati.webp" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Tiro+Devanagari+Marathi:ital@0;1&family=Noto+Serif+Devanagari:wght@500;600;700&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -293,8 +295,8 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
     .ganpati-img { width: calc(var(--ge) * 0.62); height: calc(var(--ge) * 0.62); object-fit: contain; }
     .ganpati-om { font: 600 calc(var(--ge) * 0.3) 'Rozha One', serif; color: #6A121C; line-height: 1; }
 
-    /* Front page artwork (images/front_page.png) used by splash card and hero */
-    .front-art { background: url("images/front_page.png") center / 100% 100% no-repeat, #FBF1E1; }
+    /* Front page artwork (images/front_page.webp) used by splash card and hero */
+    .front-art { background: url("images/front_page.webp") center / 100% 100% no-repeat, #FBF1E1; }
     .fp { container-type: inline-size; }
     .fp-content { position: absolute; left: 11%; right: 11%; top: 76px; top: 19.5cqw; text-align: center; z-index: 5; }
     @supports (width: 1cqw) { .fp .ganpati-emblem { --ge: 22cqw; } }
@@ -345,7 +347,7 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
 
     /* Splash card = the same front page art as a card */
     .splash-scroll { position: absolute; inset: 0; display: flex; padding: 1rem; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
-    .splash-bg { position: absolute; inset: 0; background: url("images/front_page.png") center / cover no-repeat; filter: blur(18px); transform: scale(1.12); }
+    .splash-bg { position: absolute; inset: 0; background: url("images/front_page.webp") center / cover no-repeat; filter: blur(18px); transform: scale(1.12); }
     .splash-float { margin: auto; flex: none; animation: cardFloat 6s ease-in-out infinite; }
     #splash-overlay.splash-opened .splash-float { animation: none; }
     @keyframes cardFloat { 50% { transform: translateY(-5px); } }
@@ -381,7 +383,7 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
     .splash-btn { position: absolute; left: 0; right: 0; bottom: 6cqw; bottom: 22px; bottom: 6cqw; display: flex; justify-content: center; z-index: 6; }
 
 
-    /* Section background art (images/background.jpeg): palm leaves on top corners, kalash + lotus and the flower garland strip at the bottom */
+    /* Section background art (images/background.webp): palm leaves on top corners, kalash + lotus and the flower garland strip at the bottom */
     :root { --bgA: #FDECD2; --bgB: #FDECD2; --bgTop: #FDE8C7; }
     .bg-sec { position: relative; isolation: isolate; background: linear-gradient(180deg, var(--bgA), var(--bgB)); }
     .bg-sec::before, .bg-sec::after {
@@ -1226,11 +1228,13 @@ h2.font-ceremonial, h3.font-ceremonial { line-height: 1.5; }
     const weddingAudio = (() => {
       const audio = new Audio();
       audio.loop = true;
-      audio.preload = 'none';
+      audio.preload = 'auto';      // start buffering immediately so the song is ready when the card opens
       audio.src = MUSIC_SRC;
       audio.volume = 0;
       const MAX_VOL = 0.7;
       let wantPlay = false;
+      let userPaused = false;
+      let retryArmed = false;
       let fadeTimer = null;
 
       const updateUi = () => {
@@ -1257,21 +1261,54 @@ h2.font-ceremonial, h3.font-ceremonial { line-height: 1.5; }
         }, 50);
       };
 
+      const begin = () => audio.play().then(() => fadeTo(MAX_VOL, 1500));
+
+      // If the browser refuses the first attempt, try again on the very next tap / click / key press
+      const armRetry = () => {
+        if (retryArmed) return;
+        retryArmed = true;
+        const events = ['pointerdown', 'touchend', 'click', 'keydown'];
+        const off = () => {
+          retryArmed = false;
+          events.forEach((ev) => document.removeEventListener(ev, onGesture, true));
+        };
+        function onGesture(e) {
+          if (e.target && e.target.closest && e.target.closest('#music-toggle-btn')) { off(); return; }
+          if (userPaused || wantPlay) { off(); return; }
+          audio.play().then(() => {
+            wantPlay = true;
+            updateUi();
+            fadeTo(MAX_VOL, 1500);
+            off();
+          }).catch(() => {});
+        }
+        events.forEach((ev) => document.addEventListener(ev, onGesture, true));
+      };
+
       const start = async () => {
         if (wantPlay) return;
+        userPaused = false;
         wantPlay = true;
         updateUi();
         try {
-          await audio.play();
-          fadeTo(MAX_VOL, 1500);
+          await begin();
         } catch (err) {
-          wantPlay = false;
-          updateUi();
-          console.warn('Music could not start:', err);
+          if (err && err.name === 'AbortError') {
+            // Interrupted while the file was still loading: start again as soon as it can play
+            audio.addEventListener('canplay', () => {
+              if (wantPlay) begin().catch(() => { wantPlay = false; updateUi(); armRetry(); });
+            }, { once: true });
+          } else {
+            wantPlay = false;
+            updateUi();
+            armRetry();
+            console.warn('Music could not start yet:', err);
+          }
         }
       };
 
       const stop = () => {
+        userPaused = true;
         wantPlay = false;
         updateUi();
         fadeTo(0, 400, () => { if (!wantPlay) audio.pause(); });
@@ -1292,13 +1329,8 @@ h2.font-ceremonial, h3.font-ceremonial { line-height: 1.5; }
         }
       });
 
-      // Start downloading quietly after the page has loaded
-      window.addEventListener('load', () => {
-        setTimeout(() => { audio.preload = 'auto'; audio.load(); }, 1200);
-      });
-
       const toggle = () => (wantPlay ? stop() : start());
-      return { start, stop, toggle };
+      return { start, stop, toggle, isPlaying: () => !audio.paused };
     })();
 
     document.getElementById('music-toggle-btn').addEventListener('click', () => {
@@ -1422,10 +1454,10 @@ h2.font-ceremonial, h3.font-ceremonial { line-height: 1.5; }
     // Splash Gate Dismissal into Seamless Single Page
     const splashOverlay = document.getElementById('splash-overlay');
     document.getElementById('open-invitation-btn').addEventListener('click', () => {
+      weddingAudio.start();            // song starts together with the card opening
       splashOverlay.classList.add('splash-opened');
       document.body.classList.add('started');
       window.scrollTo({ top: 0, behavior: 'smooth' });
-      weddingAudio.start();
       triggerPetalBurst(34);
     });
 
