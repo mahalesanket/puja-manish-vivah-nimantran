@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="mr" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Manish &amp; Puja — Wedding Invitation</title>
+  <title>पुजा &amp; मनिष — शुभ मंगल विवाह</title>
 
   <!-- Google Fonts: Cinzel, Cormorant Garamond, and Montserrat -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Tiro+Devanagari+Marathi:ital@0;1&family=Noto+Serif+Devanagari:wght@500;600;700&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
 /* Base reset */
@@ -44,7 +44,7 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
       width: 100%;
       background-color: #24110B;
       color: var(--text-ink);
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Tiro Devanagari Marathi', 'Noto Serif Devanagari', serif;
       overflow-x: hidden;
     }
 
@@ -87,7 +87,7 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
 
     /* Micro Tracking Eyebrow Labels */
     .eyebrow-label {
-      font-family: 'Montserrat', sans-serif;
+      font-family: 'Mukta', 'Noto Sans Devanagari', sans-serif;
       font-size: 9.5px;
       font-weight: 600;
       letter-spacing: 0.25em;
@@ -280,8 +280,8 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
     .ganpati-circle {
       position: relative;
       z-index: 10;
-      width: calc(var(--ge) * 0.70);
-      height: calc(var(--ge) * 0.70);
+      width: calc(var(--ge) * 0.72);
+      height: calc(var(--ge) * 0.72);
       border-radius: 50%;
       background: rgb(253, 240, 224);
       border: 1px solid rgba(212, 175, 55, 0.65);
@@ -290,21 +290,22 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
       align-items: center;
       justify-content: center;
     }
-    .ganpati-img { width: calc(var(--ge) * 0.53); height: calc(var(--ge) * 0.53); object-fit: contain; }
-    .ganpati-om { font: 600 calc(var(--ge) * 0.3) 'Cormorant Garamond', serif; color: #6A121C; line-height: 1; }
+    .ganpati-img { width: calc(var(--ge) * 0.62); height: calc(var(--ge) * 0.62); object-fit: contain; }
+    .ganpati-om { font: 600 calc(var(--ge) * 0.3) 'Rozha One', serif; color: #6A121C; line-height: 1; }
 
     /* Front page artwork (images/front_page.png) used by splash card and hero */
     .front-art { background: url("images/front_page.png") center / 100% 100% no-repeat, #FBF1E1; }
     .fp { container-type: inline-size; }
-    .fp-content { position: absolute; left: 11%; right: 11%; top: 60px; top: 15.5cqw; text-align: center; z-index: 5; }
-    @supports (width: 1cqw) { .fp .ganpati-emblem { --ge: 21cqw; } }
-    .fp-shloka { font: italic 400 11px/1.35 'Cormorant Garamond', serif; font-size: 2.9cqw; color: #6E4735; margin: 0.6cqw auto 1.6cqw; }
-    .fp-eyebrow { font-size: 8.5px; font-size: 2.2cqw; margin-bottom: 2cqw; }
-    .fp-names { font-family: 'Cinzel', serif; font-weight: 600; font-size: 34px; font-size: 9cqw; line-height: 1.06; letter-spacing: 0.06em; color: #3A1D12; }
-    .fp-names .hi, .fp-names .nm { display: block; }
-    .fp-amp { font: italic 400 0.8em 'Cormorant Garamond', serif; color: #C6933A; letter-spacing: 0; }
-    .fp-invite { font: italic 400 14px/1.3 'Cormorant Garamond', serif; font-size: 3.7cqw; color: #6E4735; margin-top: 1.4cqw; }
-    .fp-date { font: 600 11px/1.3 'Cinzel', serif; font-size: 3cqw; letter-spacing: 0.14em; color: #6A121C; margin-top: 1.2cqw; }
+    .fp-content { position: absolute; left: 11%; right: 11%; top: 76px; top: 19.5cqw; text-align: center; z-index: 5; }
+    @supports (width: 1cqw) { .fp .ganpati-emblem { --ge: 22cqw; } }
+    .fp-shloka { font: italic 400 11px/1.45 'Tiro Devanagari Marathi', serif; font-size: 2.8cqw; color: #6E4735; margin: -1cqw auto 1.2cqw; }
+    .fp-eyebrow { font-size: 8.5px; font-size: 2.2cqw; margin-bottom: 1.5cqw; }
+    .fp-names { font-family: 'Rozha One', serif; font-weight: 400; font-size: 32px; font-size: 9.6cqw; line-height: 1.35; color: #3A1D12; }
+    .fp-names .hi, .fp-names .nm { display: inline-block; }
+    .fp-names > span + span { margin-left: 0.28em; }
+    .fp-amp { font: 400 0.75em 'Rozha One', serif; color: #C6933A; letter-spacing: 0; }
+    .fp-invite { font: 400 14px/1.4 'Tiro Devanagari Marathi', serif; font-size: 3.7cqw; color: #6E4735; margin-top: 1cqw; }
+    .fp-date { font: 600 12px/1.4 'Mukta', sans-serif; font-size: 3.2cqw; color: #6A121C; margin-top: 0.9cqw; }
 
     /* Hero (full-bleed front page art) */
     .hero-front {
@@ -338,8 +339,8 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
       to { opacity: 1; transform: none; filter: blur(0); }
     }
     @keyframes nameIn {
-      from { opacity: 0; transform: translateY(14px) scale(0.96); letter-spacing: 0.22em; filter: blur(8px); }
-      to { opacity: 1; transform: none; letter-spacing: 0.06em; filter: blur(0); }
+      from { opacity: 0; transform: translateY(14px) scale(0.94); filter: blur(8px); }
+      to { opacity: 1; transform: none; filter: blur(0); }
     }
 
     /* Splash card = the same front page art as a card */
@@ -390,7 +391,7 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
       right: 0;
       z-index: -1;
       aspect-ratio: 864 / 420;
-      background: url("images/background.jpeg") no-repeat;
+      background: url("images/background.webp") no-repeat;
       background-size: 100% auto;
       pointer-events: none;
     }
@@ -417,14 +418,14 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
     }
   
     /* Utilities (plain CSS) */
-.-right-3p5{right:-.875rem}.-top-3p5{top:-.875rem}.absolute{position:absolute}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.aspect-16-9{aspect-ratio:16/9}.aspect-3-4p65{aspect-ratio:3/4.65}.aspect-square{aspect-ratio:1/1}.backdrop-blur-sm{backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}.bg-gradient-to-b{background-image:linear-gradient(to bottom,var(--gf,transparent),var(--gv,var(--gf,transparent)),var(--gt,transparent))}.bg-gradient-to-r{background-image:linear-gradient(to right,var(--gf,transparent),var(--gv,var(--gf,transparent)),var(--gt,transparent))}.bg-gradient-to-t{background-image:linear-gradient(to top,var(--gf,transparent),var(--gv,var(--gf,transparent)),var(--gt,transparent))}.blur-xl{filter:blur(24px)}.border{border-width:1px}.border-t{border-top-width:1px}.bottom-0{bottom:0}.bottom-5{bottom:1.25rem}.col-span-2{grid-column:span 2/span 2}.cursor-pointer{cursor:pointer}.fixed{position:fixed}.flex-1{flex:1 1 0%}.font-ceremonial{font-family:'Cinzel',serif}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-sans{font-family:'Montserrat',sans-serif}.font-semibold{font-weight:600}.font-serif{font-family:'Cormorant Garamond',Georgia,serif}.gap-1p5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2p5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3p5{gap:0.875rem}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.h-10{height:2.5rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-20{height:5rem}.h-28{height:7rem}.h-3{height:0.75rem}.h-3p5{height:0.875rem}.h-32{height:8rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-176px{height:176px}.h-1px{height:1px}.h-215px{height:215px}.h-full{height:100%}.inset-0{inset:0}.inset-12px{inset:12px}.inset-8px{inset:8px}.inset-x-0{left:0;right:0}.italic{font-style:italic}.leading-1p08{line-height:1.08}.leading-1p12{line-height:1.12}.leading-1p25{line-height:1.25}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.max-h-40{max-height:10rem}.max-h-75vh{max-height:75vh}.max-w-270px{max-width:270px}.max-w-290px{max-width:290px}.max-w-300px{max-width:300px}.max-w-310px{max-width:310px}.max-w-320px{max-width:320px}.max-w-366px{max-width:366px}.max-w-md{max-width:28rem}.mx-auto{margin-left:auto;margin-right:auto}.object-contain{object-fit:contain}.object-cover{object-fit:cover}.object-top{object-position:top}.opacity-10{opacity:0.1}.opacity-55{opacity:0.55}.opacity-65{opacity:0.65}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.pointer-events-none{pointer-events:none}.relative{position:relative}.right-5{right:1.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.scale-110{transform:scale(1.1)}.scroll-smooth{scroll-behavior:smooth}.select-none{user-select:none}.shadow-custom-1{box-shadow:0 26px 65px rgba(0,0,0,0.6)}.shadow-custom-2{box-shadow:0 6px 18px rgba(0,0,0,0.3)}.shadow-custom-3{box-shadow:0 6px 24px rgba(198,147,58,0.35)}.shadow-custom-4{box-shadow:0 8px 20px rgba(58,29,18,0.1)}.shadow-custom-5{box-shadow:0 8px 24px rgba(0,0,0,0.45)}.shadow-inner{box-shadow:inset 0 2px 4px 0 rgba(0,0,0,.05)}.shadow-lg{box-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1)}.text-10px{font-size:10px}.text-11p5px{font-size:11.5px}.text-11px{font-size:11px}.text-12p5px{font-size:12.5px}.text-12px{font-size:12px}.text-13px{font-size:13px}.text-14p5px{font-size:14.5px}.text-15px{font-size:15px}.text-16px{font-size:16px}.text-17p5px{font-size:17.5px}.text-17px{font-size:17px}.text-18p5px{font-size:18.5px}.text-21px{font-size:21px}.text-23px{font-size:23px}.text-25px{font-size:25px}.text-28px{font-size:28px}.text-29px{font-size:29px}.text-31px{font-size:31px}.text-34px{font-size:34px}.text-35px{font-size:35px}.text-38px{font-size:38px}.text-8p5px{font-size:8.5px}.text-9p5px{font-size:9.5px}.text-9px{font-size:9px}.text-center{text-align:center}.text-left{text-align:left}.top-0{top:0}.tracking-0p03em{letter-spacing:0.03em}.tracking-0p04em{letter-spacing:0.04em}.tracking-0p05em{letter-spacing:0.05em}.tracking-0p06em{letter-spacing:0.06em}.tracking-0p07em{letter-spacing:0.07em}.tracking-0p08em{letter-spacing:0.08em}.tracking-0p12em{letter-spacing:0.12em}.tracking-0p14em{letter-spacing:0.14em}.tracking-0p1em{letter-spacing:0.1em}.tracking-0p22em{letter-spacing:0.22em}.tracking-0p24em{letter-spacing:0.24em}.tracking-0p25em{letter-spacing:0.25em}.tracking-0p26em{letter-spacing:0.26em}.tracking-0p28em{letter-spacing:0.28em}.tracking-0p2em{letter-spacing:0.2em}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.underline{text-decoration:underline}.uppercase{text-transform:uppercase}.w-10{width:2.5rem}.w-12{width:3rem}.w-16{width:4rem}.w-2{width:0.5rem}.w-20{width:5rem}.w-3p5{width:0.875rem}.w-32{width:8rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-240px{width:240px}.w-275px{width:275px}.w-full{width:100%}.z-10{z-index:10}.z-20{z-index:20}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}
+.-right-3p5{right:-.875rem}.-top-3p5{top:-.875rem}.absolute{position:absolute}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.aspect-16-9{aspect-ratio:16/9}.aspect-3-4p65{aspect-ratio:3/4.65}.aspect-square{aspect-ratio:1/1}.backdrop-blur-sm{backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}.bg-gradient-to-b{background-image:linear-gradient(to bottom,var(--gf,transparent),var(--gv,var(--gf,transparent)),var(--gt,transparent))}.bg-gradient-to-r{background-image:linear-gradient(to right,var(--gf,transparent),var(--gv,var(--gf,transparent)),var(--gt,transparent))}.bg-gradient-to-t{background-image:linear-gradient(to top,var(--gf,transparent),var(--gv,var(--gf,transparent)),var(--gt,transparent))}.blur-xl{filter:blur(24px)}.border{border-width:1px}.border-t{border-top-width:1px}.bottom-0{bottom:0}.bottom-5{bottom:1.25rem}.col-span-2{grid-column:span 2/span 2}.cursor-pointer{cursor:pointer}.fixed{position:fixed}.flex-1{flex:1 1 0%}.font-ceremonial{font-family:'Rozha One','Noto Serif Devanagari',serif}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-sans{font-family:'Mukta','Noto Sans Devanagari',sans-serif}.font-semibold{font-weight:600}.font-serif{font-family:'Tiro Devanagari Marathi','Noto Serif Devanagari',serif}.gap-1p5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2p5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3p5{gap:0.875rem}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.h-10{height:2.5rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-20{height:5rem}.h-28{height:7rem}.h-3{height:0.75rem}.h-3p5{height:0.875rem}.h-32{height:8rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-176px{height:176px}.h-1px{height:1px}.h-215px{height:215px}.h-full{height:100%}.inset-0{inset:0}.inset-12px{inset:12px}.inset-8px{inset:8px}.inset-x-0{left:0;right:0}.italic{font-style:italic}.leading-1p08{line-height:1.08}.leading-1p12{line-height:1.12}.leading-1p25{line-height:1.25}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.max-h-40{max-height:10rem}.max-h-75vh{max-height:75vh}.max-w-270px{max-width:270px}.max-w-290px{max-width:290px}.max-w-300px{max-width:300px}.max-w-310px{max-width:310px}.max-w-320px{max-width:320px}.max-w-366px{max-width:366px}.max-w-md{max-width:28rem}.mx-auto{margin-left:auto;margin-right:auto}.object-contain{object-fit:contain}.object-cover{object-fit:cover}.object-top{object-position:top}.opacity-10{opacity:0.1}.opacity-55{opacity:0.55}.opacity-65{opacity:0.65}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.pointer-events-none{pointer-events:none}.relative{position:relative}.right-5{right:1.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.scale-110{transform:scale(1.1)}.scroll-smooth{scroll-behavior:smooth}.select-none{user-select:none}.shadow-custom-1{box-shadow:0 26px 65px rgba(0,0,0,0.6)}.shadow-custom-2{box-shadow:0 6px 18px rgba(0,0,0,0.3)}.shadow-custom-3{box-shadow:0 6px 24px rgba(198,147,58,0.35)}.shadow-custom-4{box-shadow:0 8px 20px rgba(58,29,18,0.1)}.shadow-custom-5{box-shadow:0 8px 24px rgba(0,0,0,0.45)}.shadow-inner{box-shadow:inset 0 2px 4px 0 rgba(0,0,0,.05)}.shadow-lg{box-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1)}.text-10px{font-size:11.6px}.text-11p5px{font-size:13.3px}.text-11px{font-size:12.8px}.text-12p5px{font-size:13.5px}.text-12px{font-size:13.9px}.text-13px{font-size:14px}.text-14p5px{font-size:15.7px}.text-15px{font-size:16.2px}.text-16px{font-size:17.3px}.text-17p5px{font-size:18.9px}.text-17px{font-size:18.4px}.text-18p5px{font-size:20px}.text-21px{font-size:22.7px}.text-23px{font-size:24.8px}.text-25px{font-size:27px}.text-28px{font-size:30.2px}.text-29px{font-size:31.3px}.text-31px{font-size:33.5px}.text-34px{font-size:36.7px}.text-35px{font-size:37.8px}.text-38px{font-size:41px}.text-8p5px{font-size:9.9px}.text-9p5px{font-size:11px}.text-9px{font-size:10.4px}.text-center{text-align:center}.text-left{text-align:left}.top-0{top:0}.tracking-0p03em{letter-spacing:0.03em}.tracking-0p04em{letter-spacing:0.04em}.tracking-0p05em{letter-spacing:0.05em}.tracking-0p06em{letter-spacing:0.06em}.tracking-0p07em{letter-spacing:0.07em}.tracking-0p08em{letter-spacing:0.08em}.tracking-0p12em{letter-spacing:0.12em}.tracking-0p14em{letter-spacing:0.14em}.tracking-0p1em{letter-spacing:0.1em}.tracking-0p22em{letter-spacing:0.22em}.tracking-0p24em{letter-spacing:0.24em}.tracking-0p25em{letter-spacing:0.25em}.tracking-0p26em{letter-spacing:0.26em}.tracking-0p28em{letter-spacing:0.28em}.tracking-0p2em{letter-spacing:0.2em}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.underline{text-decoration:underline}.uppercase{text-transform:uppercase}.w-10{width:2.5rem}.w-12{width:3rem}.w-16{width:4rem}.w-2{width:0.5rem}.w-20{width:5rem}.w-3p5{width:0.875rem}.w-32{width:8rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-240px{width:240px}.w-275px{width:275px}.w-full{width:100%}.z-10{z-index:10}.z-20{z-index:20}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}
 .bg-27110B{background-color:#27110B}.bg-6A121C{background-color:#6A121C}.bg-C6933A-55{background-color:rgba(198,147,58,0.55)}.bg-E3C578-45{background-color:rgba(227,197,120,0.45)}.bg-F6E6CA{background-color:#F6E6CA}.bg-F6E6CA-80{background-color:rgba(246,230,202,0.8)}.bg-FDF4DF{background-color:#FDF4DF}.bg-FDF7EB{background-color:#FDF7EB}.bg-FDF7EB-90{background-color:rgba(253,247,235,0.9)}.bg-FFFCF7{background-color:#FFFCF7}.bg-FFFCF7-85{background-color:rgba(255,252,247,0.85)}.bg-FFFCF7-92{background-color:rgba(255,252,247,0.92)}.bg-amber-500{background-color:#f59e0b}.bg-black-85{background-color:rgba(0,0,0,0.85)}.bg-emerald-700{background-color:#047857}.border-C6933A-25{border-color:rgba(198,147,58,0.25)}.border-C6933A-28{border-color:rgba(198,147,58,0.28)}.border-C6933A-30{border-color:rgba(198,147,58,0.3)}.border-C6933A-35{border-color:rgba(198,147,58,0.35)}.border-C6933A-40{border-color:rgba(198,147,58,0.4)}.border-C6933A-45{border-color:rgba(198,147,58,0.45)}.border-C6933A-50{border-color:rgba(198,147,58,0.5)}.border-C6933A-55{border-color:rgba(198,147,58,0.55)}.border-C6933A-65{border-color:rgba(198,147,58,0.65)}.border-C6933A-75{border-color:rgba(198,147,58,0.75)}.border-D4AF37{border-color:#D4AF37}.border-D4AF37-65{border-color:rgba(212,175,55,0.65)}.border-D4AF37-70{border-color:rgba(212,175,55,0.7)}.border-D4AF37-75{border-color:rgba(212,175,55,0.75)}.border-DFC06E-55{border-color:rgba(223,192,110,0.55)}.border-E3C578-55{border-color:rgba(227,197,120,0.55)}.flex{display:flex}.flex-col{flex-direction:column}.from-3A1D12-65{--gf:rgba(58,29,18,0.65)}.from-B88428{--gf:#B88428}.from-F0D9B5{--gf:#F0D9B5}.from-F6E6CA{--gf:#F6E6CA}.from-FDF7EB{--gf:#FDF7EB}.grid{display:grid}.inline-flex{display:inline-flex}.items-center{align-items:center}.justify-center{justify-content:center}.p-1p5{padding:0.375rem}.p-2p5{padding:0.625rem}.p-4{padding:1rem}.placeholder-845937-60::placeholder{color:rgba(132,89,55,0.6)}.text-3A1D12{color:#3A1D12}.text-5C2314{color:#5C2314}.text-6A121C{color:#6A121C}.text-6E4735{color:#6E4735}.text-845937{color:#845937}.text-B88428{color:#B88428}.text-C6933A{color:#C6933A}.text-E3C578{color:#E3C578}.text-E3C578-85{color:rgba(227,197,120,0.85)}.text-EFE0B9{color:#EFE0B9}.text-FDF7EB{color:#FDF7EB}.text-FDF7EB-90{color:rgba(253,247,235,0.9)}.text-FDF7EB-95{color:rgba(253,247,235,0.95)}.text-white{color:#fff}.text-white-95{color:rgba(255,255,255,0.95)}.to-3A1D12-80{--gt:rgba(58,29,18,0.8)}.to-B88428{--gt:#B88428}.to-F0D9B5{--gt:#F0D9B5}.to-transparent{--gt:transparent}.via-EFE0B9{--gv:#EFE0B9}.via-F0D9B5-80{--gv:rgba(240,217,181,0.8)}.via-F6E6CA{--gv:#F6E6CA}.via-F6E6CA-85{--gv:rgba(246,230,202,0.85)}.via-FDF7EB-20{--gv:rgba(253,247,235,0.2)}
 .my-1{margin-top:0.25rem;margin-bottom:0.25rem}.my-2{margin-top:0.5rem;margin-bottom:0.5rem}.my-4{margin-top:1rem;margin-bottom:1rem}.my-5{margin-top:1.25rem;margin-bottom:1.25rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3p5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-7{padding-left:1.75rem;padding-right:1.75rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2p5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-7{padding-top:1.75rem;padding-bottom:1.75rem}.py-8{padding-top:2rem;padding-bottom:2rem}.py-9{padding-top:2.25rem;padding-bottom:2.25rem}.rounded-10px{border-radius:10px}.rounded-15px{border-radius:15px}.rounded-18px{border-radius:18px}.rounded-24px{border-radius:24px}.rounded-7px{border-radius:7px}.rounded-t-full{border-top-left-radius:9999px;border-top-right-radius:9999px}
 .-mt-14{margin-top:-3.5rem}.-mt-3{margin-top:-0.75rem}.mb-1{margin-bottom:0.25rem}.mb-1p5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-3p5{margin-bottom:0.875rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mb-7{margin-bottom:1.75rem}.mt-0p5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1p5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.mt-2p5{margin-top:0.625rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.pb-12{padding-bottom:3rem}.pb-16{padding-bottom:4rem}.pb-2{padding-bottom:0.5rem}.pb-6{padding-bottom:1.5rem}.pb-8{padding-bottom:2rem}.pt-0{padding-top:0rem}.pt-1{padding-top:0.25rem}.pt-11{padding-top:2.75rem}.pt-2{padding-top:0.5rem}.pt-4{padding-top:1rem}.pt-8{padding-top:2rem}.space-y-2p5>*+*{margin-top:0.625rem}.space-y-3>*+*{margin-top:0.75rem}
 .duration-700{transition-duration:700ms}
 .active-scale-90:active{transform:scale(0.9)}.active-scale-95:active{transform:scale(0.95)}.focus-border-6A121C:focus{border-color:#6A121C}.focus-outline-none:focus{outline:2px solid transparent;outline-offset:2px}.group:hover .group-hover-scale-105{transform:scale(1.05)}.selection-bg-amber-200::selection,.selection-bg-amber-200 ::selection{background-color:#fde68a}.selection-text-maroon::selection,.selection-text-maroon ::selection{color:#6A121C}
 .hidden{display:none}
-@media (min-width:640px){.sm-text-13px{font-size:13px}.sm-text-23px{font-size:23px}.sm-text-25px{font-size:25px}.sm-text-27px{font-size:27px}.sm-text-31px{font-size:31px}.sm-text-42px{font-size:42px}.sm-w-295px{width:295px}}
+@media (min-width:640px){.sm-text-13px{font-size:14px}.sm-text-23px{font-size:24.8px}.sm-text-25px{font-size:27px}.sm-text-27px{font-size:29.2px}.sm-text-31px{font-size:33.5px}.sm-text-42px{font-size:45.4px}.sm-w-295px{width:295px}}
 
 /* Speed & smoothness */
 .reveal-up,.reveal-scale{will-change:opacity,transform}
@@ -465,6 +466,27 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
   .dev-ticker { text-align: center; white-space: normal; }
   .dev-ticker span { padding-left: 0; animation: none !important; }
 }
+
+/* ===== Marathi typography & ornaments ===== */
+html { font-synthesis: none; }
+*, *::before, *::after { letter-spacing: 0 !important; }
+.leading-1p08, .leading-1p12, .leading-1p25 { line-height: 1.5; }
+.leading-snug { line-height: 1.6; }
+.leading-relaxed { line-height: 1.85; }
+.leading-none { line-height: 1.25; }
+.font-serif.font-semibold { font-family: 'Noto Serif Devanagari', 'Tiro Devanagari Marathi', serif; font-weight: 600; }
+.font-ceremonial { font-weight: 400; line-height: 1.5; }
+h2.font-ceremonial, h3.font-ceremonial { line-height: 1.5; }
+.sec-title { position: relative; }
+.sec-title::after { content: '❖'; display: block; margin: 6px auto 0; font-family: serif; font-size: 13px; color: #C6933A; line-height: 1; }
+.sec-eyebrow { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
+.sec-eyebrow::before, .sec-eyebrow::after { content: ''; width: 26px; height: 1px; background: linear-gradient(90deg, transparent, #C6933A); }
+.sec-eyebrow::after { transform: scaleX(-1); }
+.royal-card::before { content: '❖'; position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); padding: 0 8px; background: #FDF9F1; color: #C6933A; font: 11px/1 serif; z-index: 2; margin-top: 6px; }
+.eyebrow-label { font-size: 11px; }
+.fp-eyebrow { font-size: 10px; font-size: 2.7cqw; }
+.fp-shloka { font-size: 2.7cqw; }
+.countdown-box .eyebrow-label { font-size: 11.5px; }
 </style>
 </head>
 
@@ -593,15 +615,15 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
           <div class="ganpati-emblem">
             <svg class="ganpati-ring animate-mandala-spin" viewBox="0 0 140 140" aria-hidden="true"><use href="#ganpatiRingArt"></use></svg>
             <div class="ganpati-circle animate-aura">
-              <img class="ganpati-img" src="images/ganpati.png" alt="Ganpati Bappa" decoding="async"
+              <img class="ganpati-img" src="images/ganpati.webp" alt="Ganpati Bappa" decoding="async"
                 onerror='this.outerHTML="<span class=\"ganpati-om\">ॐ</span>"' />
             </div>
           </div>
           <p class="fp-shloka">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।<br />निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥</p>
-          <p class="eyebrow-label fp-eyebrow">TOGETHER WITH THEIR FAMILIES</p>
-          <h1 class="fp-names"><span class="nm">PUJA <span class="fp-amp">&amp;</span></span><span class="nm">MANISH</span></h1>
-          <p class="fp-invite">cordially invite you to celebrate their wedding</p>
-          <p class="fp-date">WEDNESDAY, 20TH JANUARY 2027</p>
+          <p class="eyebrow-label fp-eyebrow">उभय परिवारांतर्फे सस्नेह निमंत्रण</p>
+          <h1 class="fp-names"><span class="nm">पुजा <span class="fp-amp">&amp;</span></span><span class="nm">मनिष</span></h1>
+          <p class="fp-invite">॥ यांचा शुभ मंगल विवाह ॥</p>
+          <p class="fp-date">बुधवार, २० जानेवारी २०२७</p>
         </div>
         <div class="splash-btn">
           <button
@@ -613,7 +635,7 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
               <rect x="3" y="5" width="18" height="14" rx="2" />
               <path d="M3 7l9 6 9-6" />
             </svg>
-            <span>OPEN INVITATION</span>
+            <span>निमंत्रण उघडा</span>
           </button>
         </div>
       </div>
@@ -628,20 +650,20 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
 
     <!-- 1. HERO & LORD GANPATI INVOCATION -->
     <section id="top" class="hero-front">
-      <div class="fp-stage fp front-art" role="img" aria-label="Manish and Puja wedding invitation artwork">
+      <div class="fp-stage fp front-art" role="img" aria-label="पुजा आणि मनिष शुभ मंगल विवाह निमंत्रण">
       <div class="fp-content">
           <div class="ganpati-emblem hi" style="--d:0.15s">
             <svg class="ganpati-ring animate-mandala-spin" viewBox="0 0 140 140" aria-hidden="true"><use href="#ganpatiRingArt"></use></svg>
             <div class="ganpati-circle animate-aura">
-              <img class="ganpati-img" src="images/ganpati.png" alt="Ganpati Bappa" decoding="async"
+              <img class="ganpati-img" src="images/ganpati.webp" alt="Ganpati Bappa" decoding="async"
                 onerror='this.outerHTML="<span class=\"ganpati-om\">ॐ</span>"' />
             </div>
           </div>
           <p class="fp-shloka hi" style="--d:0.4s">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।<br />निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥</p>
-          <p class="eyebrow-label fp-eyebrow hi" style="--d:0.55s">TOGETHER WITH THEIR FAMILIES</p>
-          <h1 class="fp-names"><span class="hi" style="--d:0.7s">PUJA <span class="fp-amp">&amp;</span></span><span class="hi" style="--d:0.95s">MANISH</span></h1>
-          <p class="fp-invite hi" style="--d:1.2s">cordially invite you to celebrate their wedding</p>
-          <p class="fp-date hi" style="--d:1.4s">WEDNESDAY, 20TH JANUARY 2027</p>
+          <p class="eyebrow-label fp-eyebrow hi" style="--d:0.55s">उभय परिवारांतर्फे सस्नेह निमंत्रण</p>
+          <h1 class="fp-names"><span class="hi" style="--d:0.7s">पुजा <span class="fp-amp">&amp;</span></span><span class="hi" style="--d:0.95s">मनिष</span></h1>
+          <p class="fp-invite hi" style="--d:1.2s">॥ यांचा शुभ मंगल विवाह ॥</p>
+          <p class="fp-date hi" style="--d:1.4s">बुधवार, २० जानेवारी २०२७</p>
       </div>
       </div>
       <span class="scroll-cue" aria-hidden="true">&#8964;</span>
@@ -650,88 +672,86 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
     <!-- 2. THE PARIVAR -->
     <section id="parivar" class="bg-sec px-5 py-8 text-center">
       <div class="reveal-up">
-        <p class="eyebrow-label mb-2">THE PARIVAR</p>
-        <h2 class="font-ceremonial text-25px sm-text-27px tracking-0p07em font-semibold text-3A1D12 mb-7">
-          WITH THE BLESSINGS OF
+        <p class="eyebrow-label sec-eyebrow mb-2">आमचा परिवार</p>
+        <h2 class="sec-title font-ceremonial text-25px sm-text-27px tracking-0p07em font-semibold text-3A1D12 mb-7">
+          शुभाशीर्वाद
         </h2>
       </div>
 
       <!-- Bride Card -->
       <div class="royal-card px-6 py-8 mb-6 text-center reveal-up overflow-hidden">
         <p class="eyebrow-label text-9p5px tracking-0p25em text-845937 mb-2">
-          THE BRIDE
+          वधू
         </p>
         <h3 class="font-ceremonial text-23px sm-text-25px font-semibold tracking-0p06em text-3A1D12 mb-4">
-          PUJA MAHALE
+          चि. सौ. कां. पुजा महाले
         </h3>
         <div class="w-12 h-1px bg-C6933A-55 mx-auto mb-4"></div>
-        <p class="font-serif italic text-17px text-6E4735 mb-1">
-          Beloved younger daughter of
-        </p>
         <p class="font-serif font-semibold text-18p5px leading-snug text-3A1D12">
-          Mr. Shashikant Sadashiv Mahale &amp;<br />
-          Mrs. Ranjana Shashikant Mahale
+          सौ. रंजना व<br />
+          श्री. शशिकांत सदाशिव महाले
+        </p>
+        <p class="font-serif italic text-17px text-6E4735 mt-1">
+          यांची कनिष्ठ कन्या
         </p>
         <div class="w-12 h-1px bg-C6933A-55 mx-auto my-4"></div>
         <p class="font-serif italic text-15px leading-snug text-6E4735">
-          Granddaughter of Late Sadashiv Vitthal Mahale
+          कै. सदाशिव विठ्ठल महाले यांची नात
         </p>
         <p class="font-sans text-11p5px leading-relaxed tracking-0p03em text-6E4735 mt-4">
-          Chalisgaon, Dist. Jalgaon, Maharashtra
+          रा. चाळीसगांव, जि. जळगांव, महाराष्ट्र
         </p>
       </div>
 
       <!-- Groom Card -->
       <div class="royal-card px-6 py-8 mb-6 text-center reveal-up overflow-hidden">
         <p class="eyebrow-label text-9p5px tracking-0p25em text-845937 mb-2">
-          THE GROOM
+          वर
         </p>
         <h3 class="font-ceremonial text-23px sm-text-25px font-semibold tracking-0p06em text-3A1D12 mb-4">
-          MANISH SONAWANE
+          चि. मनिष सोनवणे
         </h3>
         <div class="w-12 h-1px bg-C6933A-55 mx-auto mb-4"></div>
-        <p class="font-serif italic text-17px text-6E4735 mb-1">
-          Beloved son of
-        </p>
         <p class="font-serif font-semibold text-18p5px leading-snug text-3A1D12">
-          Mr. Vishram Pandit Sonawane &amp;<br />
-          Mrs. Lalita Sonawane
+          सौ. ललिता व<br />
+          श्री. विश्राम पंडीत सोनवणे
+        </p>
+        <p class="font-serif italic text-17px text-6E4735 mt-1">
+          यांचे सुपुत्र
         </p>
         <div class="w-12 h-1px bg-C6933A-55 mx-auto my-4"></div>
         <p class="font-serif italic text-15px leading-snug text-6E4735">
-          Grandson of Late Pandit Vitthal Sonawane<br />
-          Nephew of Late Sudam Pandit Sonawane<br />
-          Nephew of Mr. Sanjay Jibhau Pawar
+          कै. पंडीत विठ्ठल सोनवणे यांचे नातु<br />
+          कै. सुदाम पंडीत सोनवणे यांचे पुतणे<br />
+          श्री. संजय जिभाऊ पवार यांचे भाचे
         </p>
         <p class="font-sans text-11p5px leading-relaxed tracking-0p04em text-6E4735 mt-4">
-          Waygaon, Tal. Satana &bull; presently Nashik, Maharashtra
+          रा. वायगांव ता. सटाणा ह. मु. नाशिक
         </p>
       </div>
-
-      
 
       <!-- Nimantrak Card -->
       <div class="royal-card px-6 py-6 mb-6 text-center reveal-up">
         <p class="eyebrow-label text-9px tracking-0p25em text-845937 mb-1p5">
-          NIMANTRAK &amp; WITH WARM INVITATION
+          निमंत्रक
         </p>
         <p class="font-serif font-semibold text-17p5px leading-snug text-3A1D12">
-          Mr. Shashikant Sadashiv Mahale,<br />
-          Mrs. Ranjana Shashikant Mahale &amp;<br />
-          Mr. Sanket Shashikant Mahale
+          श्री. शशिकांत सदाशिव महाले,<br />
+          सौ. रंजना शशिकांत महाले व<br />
+          चि. संकेत शशिकांत महाले
         </p>
         <p class="font-serif italic text-15px text-6E4735 mt-1">
-          Along with the entire Mahale Parivar
+          समस्त महाले परिवार
         </p>
       </div>
 
       <!-- Swagatotsav Card -->
       <div class="royal-card px-6 py-6 text-center reveal-up">
         <p class="eyebrow-label text-9px tracking-0p25em text-845937 mb-1p5">
-          SWAGATOTSAV &amp; WARM WELCOME
+          स्वागतोत्सुक
         </p>
         <p class="font-serif font-semibold text-17p5px leading-snug text-3A1D12">
-          Mr. Chirag Ashok Khairnar,<br />Mrs. Yamini Chirag Khairnar &amp;<br />Mr. Shivansh Chirag Khairnar
+          श्री. चिराग अशोक खैरनार,<br />सौ. यामिनी चिराग खैरनार व<br />चि. शिवांश चिराग खैरनार
         </p>
         
       </div>
@@ -740,31 +760,31 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
     <!-- 3. SHUBH MUHURAT LIVE COUNTDOWN -->
     <section id="countdown" class="bg-sec relative px-6 py-9 text-center overflow-hidden">
       <div class="reveal-up">
-        <p class="eyebrow-label mb-2">SHUBH MUHURAT</p>
-        <h2 class="font-ceremonial text-25px sm-text-27px leading-1p25 tracking-0p06em font-semibold text-3A1D12">
-          COUNTING DOWN TO THE<br />SACRED VOWS
+        <p class="eyebrow-label sec-eyebrow mb-2">शुभ मुहूर्त</p>
+        <h2 class="sec-title font-ceremonial text-25px sm-text-27px leading-1p25 tracking-0p06em font-semibold text-3A1D12">
+          शुभ मंगल क्षणाची<br />प्रतीक्षा
         </h2>
         <p class="font-serif italic text-17p5px text-6E4735 mt-2p5 mb-7">
-          Paush Shu. 13, Shake 1948 &bull; 20th January 2027<br />12:37 PM IST
+          मिती पौष शु।। १३ शके १९४८<br />बुधवार, २० जानेवारी २०२७<br />दुपारी १२.३७ वा. (स्टँ. टा.)
         </p>
       </div>
 
       <div class="grid grid-cols-2 gap-3p5 max-w-310px mx-auto relative z-10 reveal-scale">
         <div class="countdown-box py-5 px-3">
-          <div id="cd-days" class="font-serif text-35px font-semibold leading-none text-3A1D12">00</div>
-          <div class="eyebrow-label text-9px tracking-0p22em text-845937 mt-2">DAYS</div>
+          <div id="cd-days" class="font-serif text-35px font-semibold leading-none text-3A1D12">००</div>
+          <div class="eyebrow-label text-9px tracking-0p22em text-845937 mt-2">दिवस</div>
         </div>
         <div class="countdown-box py-5 px-3">
-          <div id="cd-hours" class="font-serif text-35px font-semibold leading-none text-3A1D12">00</div>
-          <div class="eyebrow-label text-9px tracking-0p22em text-845937 mt-2">HOURS</div>
+          <div id="cd-hours" class="font-serif text-35px font-semibold leading-none text-3A1D12">००</div>
+          <div class="eyebrow-label text-9px tracking-0p22em text-845937 mt-2">तास</div>
         </div>
         <div class="countdown-box py-5 px-3">
-          <div id="cd-mins" class="font-serif text-35px font-semibold leading-none text-3A1D12">00</div>
-          <div class="eyebrow-label text-9px tracking-0p22em text-845937 mt-2">MINS</div>
+          <div id="cd-mins" class="font-serif text-35px font-semibold leading-none text-3A1D12">००</div>
+          <div class="eyebrow-label text-9px tracking-0p22em text-845937 mt-2">मिनिटे</div>
         </div>
         <div class="countdown-box py-5 px-3">
-          <div id="cd-secs" class="font-serif text-35px font-semibold leading-none text-6A121C">00</div>
-          <div class="eyebrow-label text-9px tracking-0p22em text-845937 mt-2">SECS</div>
+          <div id="cd-secs" class="font-serif text-35px font-semibold leading-none text-6A121C">००</div>
+          <div class="eyebrow-label text-9px tracking-0p22em text-845937 mt-2">सेकंद</div>
         </div>
       </div>
     </section>
@@ -772,9 +792,9 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
     <!-- 4. VIVAH UTSAV CEREMONIES -->
     <section id="ceremonies" class="bg-sec px-5 py-8 text-center">
       <div class="reveal-up">
-        <p class="eyebrow-label mb-2">VIVAH UTSAV</p>
-        <h2 class="font-ceremonial text-25px sm-text-27px tracking-0p06em font-semibold text-3A1D12 mb-7">
-          JOIN US IN CELEBRATION
+        <p class="eyebrow-label sec-eyebrow mb-2">विवाह उत्सव</p>
+        <h2 class="sec-title font-ceremonial text-25px sm-text-27px tracking-0p06em font-semibold text-3A1D12 mb-7">
+          आनंदाचे क्षण
         </h2>
       </div>
 
@@ -789,29 +809,28 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
         </div>
 
         <p class="eyebrow-label text-9p5px tracking-0p24em text-845937 mb-1p5">
-          HENNA &amp; SANGEET EVENING
+          मेहंदी व संगीत संध्या
         </p>
         <h3 class="font-ceremonial text-21px sm-text-23px font-semibold tracking-0p05em text-3A1D12 mb-3">
-          MEHENDI CEREMONY
+          मेहंदी समारंभ
         </h3>
 
         <p class="font-serif font-semibold text-17p5px text-5C2314">
-          Monday, 18th January 2027
+          सोमवार, १८ जानेवारी २०२७
         </p>
         <p class="font-sans text-11p5px text-845937 mt-1 mb-3">
-          6:00 PM Onwards
+          सायं. ६.०० वा. पासून
         </p>
 
         <div class="inline-flex items-center gap-1p5 px-3 py-1 rounded-full bg-F6E6CA-80 border border-C6933A-35 mb-4">
           <span class="w-2 h-2 rounded-full bg-emerald-700"></span>
           <span class="font-sans text-10px font-medium tracking-0p12em uppercase text-5C2314">
-            Attire: Emerald &amp; Marigold
+            पोशाख: हिरवा व केशरी झेंडू
           </span>
         </div>
 
         <p class="font-sans text-12px leading-relaxed text-6E4735 max-w-270px mx-auto mb-6">
-          Mahale Residence, Plot-No : 17, Shastri Nagar,<br />
-          Janta Society, Chalisgaon
+          महाले निवास, प्लॉट नं. १७, शास्त्री नगर,<br />जनता सोसायटी, चाळीसगांव
         </p>
 
         <a
@@ -824,7 +843,7 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
             <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z" />
             <circle cx="12" cy="11" r="2.2" />
           </svg>
-          <span>Open Google Maps</span>
+          <span>नकाशावर पहा</span>
         </a>
       </div>
 
@@ -838,29 +857,28 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
         </div>
 
         <p class="eyebrow-label text-9p5px tracking-0p24em text-845937 mb-1p5">
-          SACRED TURMERIC BLESSING
+          पवित्र हळदी आशीर्वाद
         </p>
         <h3 class="font-ceremonial text-21px sm-text-23px font-semibold tracking-0p05em text-3A1D12 mb-3">
-          HALDI CEREMONY
+          हळदी समारंभ
         </h3>
 
         <p class="font-serif font-semibold text-17p5px text-5C2314">
-          Tuesday, 19th January 2027
+          मंगळवार, १९ जानेवारी २०२७
         </p>
         <p class="font-sans text-11p5px text-845937 mt-1 mb-3">
-          5:00 PM Onwards
+          सायं. ५.०० वा. पासून
         </p>
 
         <div class="inline-flex items-center gap-1p5 px-3 py-1 rounded-full bg-F6E6CA-80 border border-C6933A-35 mb-4">
           <span class="w-2 h-2 rounded-full bg-amber-500"></span>
           <span class="font-sans text-10px font-medium tracking-0p12em uppercase text-5C2314">
-            Attire: Sunshine Yellow &amp; Ivory
+            पोशाख: पिवळा व क्रीम
           </span>
         </div>
 
         <p class="font-sans text-12px leading-relaxed text-6E4735 max-w-270px mx-auto mb-6">
-          Mahale Residence, Plot-No : 17, Shastri Nagar,<br />
-          Janta Society, Chalisgaon
+          महाले निवास, प्लॉट नं. १७, शास्त्री नगर,<br />जनता सोसायटी, चाळीसगांव
         </p>
 
         <a
@@ -873,7 +891,7 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
             <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z" />
             <circle cx="12" cy="11" r="2.2" />
           </svg>
-          <span>Open Google Maps</span>
+          <span>नकाशावर पहा</span>
         </a>
       </div>
 
@@ -888,31 +906,31 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
         </div>
 
         <p class="eyebrow-label text-9p5px tracking-0p24em text-845937 mb-1p5">
-          MUHURTHAM &amp; SAAT PHERE
+          मुहूर्त व सप्तपदी
         </p>
         <h3 class="font-ceremonial text-21px sm-text-23px font-semibold tracking-0p05em text-3A1D12 mb-3">
-          MARRIAGE SOLEMNISATION
+          शुभ मंगल विवाह
         </h3>
 
         <p class="font-serif font-semibold text-17p5px text-5C2314">
-          Wednesday, 20th January 2027
+          बुधवार, २० जानेवारी २०२७
         </p>
         <p class="font-sans text-11p5px text-845937 mt-1 mb-3">
-          12:37 PM IST (Shubh Muhurat)
+          दुपारी १२.३७ वा. (स्टँ. टा.) — शुभ मुहूर्त
         </p>
 
         <div class="inline-flex items-center gap-1p5 px-3 py-1 rounded-full bg-F6E6CA-80 border border-C6933A-35 mb-4">
           <span class="w-2 h-2 rounded-full bg-6A121C"></span>
           <span class="font-sans text-10px font-medium tracking-0p12em uppercase text-5C2314">
-            Attire: Royal Traditional
+            पोशाख: पारंपरिक वेशभूषा
           </span>
         </div>
 
         <p class="font-sans text-12px leading-relaxed text-6E4735 max-w-270px mx-auto mb-6">
-          Chaitanya Farm (Krushi Paryatan)<br />
-          Next to York Wines, Sula Wine Road,<br />
-          Gangapur&ndash;Savargaon Road, Gangavare,<br />
-          Nashik, Maharashtra 422222
+          चैतन्य फार्म (कृषी पर्यटन)<br />
+          यॉर्क वाईन्सच्या बाजुला, सुला वाईन रोड,<br />
+          गंगापूर-सावरगांव रोड, गंगावरे,<br />
+          नाशिक, महाराष्ट्र ४२२२२२
         </p>
 
         <a
@@ -925,7 +943,7 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
             <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z" />
             <circle cx="12" cy="11" r="2.2" />
           </svg>
-          <span>Open Google Maps</span>
+          <span>नकाशावर पहा</span>
         </a>
       </div>
     </section>
@@ -933,9 +951,9 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
     <!-- 5. PRE-WEDDING GALLERY -->
     <section id="gallery" class="bg-sec px-5 pt-8 pb-8 text-center">
       <div class="reveal-up">
-        <p class="eyebrow-label mb-2">PRE-WEDDING CANVAS</p>
-        <h2 class="font-ceremonial text-25px sm-text-27px leading-1p25 tracking-0p06em font-semibold text-3A1D12 mb-7">
-          A FEW MOMENTS WE<br />CHERISH
+        <p class="eyebrow-label sec-eyebrow mb-2">प्री-वेडिंग क्षणचित्रे</p>
+        <h2 class="sec-title font-ceremonial text-25px sm-text-27px leading-1p25 tracking-0p06em font-semibold text-3A1D12 mb-7">
+          जपलेले<br />काही क्षण
         </h2>
       </div>
 
@@ -943,12 +961,12 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
         <div class="flex flex-col gap-3">
           <button
             type="button"
-            onclick="openLightbox(this.querySelector('img').src, 'Sacred Beginnings')"
+            onclick="openLightbox(this.querySelector('img').src, 'शुभारंभ')"
             class="bg-FFFCF7 p-1p5 rounded-10px shadow-custom-4 border border-DFC06E-55 overflow-hidden group cursor-pointer reveal-up"
           >
             <div class="aspect-square w-full overflow-hidden rounded-7px">
               <img loading="lazy" decoding="async"
-                src="images/DSC03971.JPG"
+                src="images/DSC03971.webp"
                 alt="Pre-wedding moment 1"
                 class="w-full h-full object-cover transition-transform duration-700 group-hover-scale-105"
                 onerror="this.src='https://placehold.co/400x400/FDF7EB/6A121C?text=Moment+1'"
@@ -958,12 +976,12 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
 
           <button
             type="button"
-            onclick="openLightbox(this.querySelector('img').src, 'Joyful Smiles')"
+            onclick="openLightbox(this.querySelector('img').src, 'आनंदी हास्य')"
             class="bg-FFFCF7 p-1p5 rounded-10px shadow-custom-4 border border-DFC06E-55 overflow-hidden group cursor-pointer reveal-up"
           >
             <div class="aspect-square w-full overflow-hidden rounded-7px">
               <img loading="lazy" decoding="async"
-                src="images/DSC03973.JPG"
+                src="images/DSC03973.webp"
                 alt="Pre-wedding moment 2"
                 class="w-full h-full object-cover transition-transform duration-700 group-hover-scale-105"
                 onerror="this.src='https://placehold.co/400x400/FDF7EB/6A121C?text=Moment+2'"
@@ -973,12 +991,12 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
 
           <button
             type="button"
-            onclick="openLightbox(this.querySelector('img').src, 'Together Forever')"
+            onclick="openLightbox(this.querySelector('img').src, 'कायम सोबत')"
             class="bg-FFFCF7 p-1p5 rounded-10px shadow-custom-4 border border-DFC06E-55 overflow-hidden group cursor-pointer reveal-up"
           >
             <div class="aspect-square w-full overflow-hidden rounded-7px">
               <img loading="lazy" decoding="async"
-                src="images/DSC03979.JPG"
+                src="images/DSC03979.webp"
                 alt="Pre-wedding moment 3"
                 class="w-full h-full object-cover transition-transform duration-700 group-hover-scale-105"
                 onerror="this.src='https://placehold.co/400x400/FDF7EB/6A121C?text=Moment+3'"
@@ -990,12 +1008,12 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
         <div class="flex flex-col gap-3">
           <button
             type="button"
-            onclick="openLightbox(this.querySelector('img').src, 'Hand in Hand')"
+            onclick="openLightbox(this.querySelector('img').src, 'हातात हात')"
             class="bg-FFFCF7 p-1p5 rounded-10px shadow-custom-4 border border-DFC06E-55 overflow-hidden group cursor-pointer reveal-up"
           >
             <div class="aspect-3-4p65 w-full overflow-hidden rounded-7px">
               <img loading="lazy" decoding="async"
-                src="images/DSC04257.JPG"
+                src="images/DSC04257.webp"
                 alt="Pre-wedding vertical portrait"
                 class="w-full h-full object-cover transition-transform duration-700 group-hover-scale-105"
                 onerror="this.src='https://placehold.co/400x620/FDF7EB/6A121C?text=Moment+4'"
@@ -1005,12 +1023,12 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
 
           <button
             type="button"
-            onclick="openLightbox(this.querySelector('img').src, 'Hand in Hand')"
+            onclick="openLightbox(this.querySelector('img').src, 'हातात हात')"
             class="bg-FFFCF7 p-1p5 rounded-10px shadow-custom-4 border border-DFC06E-55 overflow-hidden group cursor-pointer reveal-up"
           >
             <div class="aspect-3-4p65 w-full overflow-hidden rounded-7px">
               <img loading="lazy" decoding="async"
-                src="images/Traditional Indian Wedding Portrait.png"
+                src="images/Traditional_Indian_Wedding_Portrait.webp"
                 alt="Pre-wedding vertical portrait"
                 class="w-full h-full object-cover transition-transform duration-700 group-hover-scale-105"
                 onerror="this.src='https://placehold.co/400x620/FDF7EB/6A121C?text=Moment+4'"
@@ -1021,12 +1039,12 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
 
         <button
           type="button"
-          onclick="openLightbox(this.querySelector('img').src, 'Manish & Puja')"
+          onclick="openLightbox(this.querySelector('img').src, 'पुजा & मनिष')"
           class="col-span-2 bg-FFFCF7 p-1p5 rounded-10px shadow-custom-4 border border-DFC06E-55 overflow-hidden group cursor-pointer reveal-up"
         >
           <div class="aspect-16-9 w-full overflow-hidden rounded-7px">
             <img loading="lazy" decoding="async"
-              src="images/DSC04150.JPG"
+              src="images/DSC04150.webp"
               alt="Manish and Puja feature portrait"
               class="w-full h-full object-cover transition-transform duration-700 group-hover-scale-105"
               onerror="this.src='https://placehold.co/800x450/FDF7EB/6A121C?text=Manish+%26+Puja'"
@@ -1040,13 +1058,13 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
     <section id="blessings" class="bg-sec px-5 pt-2 pb-12 text-center">
       <div class="royal-card px-6 py-7 reveal-up">
         <p class="eyebrow-label text-9p5px tracking-0p24em text-845937 mb-1p5">
-          SHUBH ASHIRWAD
+          शुभाशीर्वाद
         </p>
         <h3 class="font-ceremonial text-21px font-semibold tracking-0p05em text-3A1D12 mb-2">
-          SEND YOUR BLESSINGS
+          आपले आशीर्वाद पाठवा
         </h3>
         <p class="font-serif italic text-16px text-6E4735 mb-5">
-          Leave a warm note or shower marigold petals upon Puja &amp; Manish
+          वधू-वरास शुभेच्छा लिहा किंवा फुलांचा वर्षाव करा
         </p>
 
         <form id="blessing-form" class="space-y-3 text-left">
@@ -1054,14 +1072,14 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
             id="guest-name"
             type="text"
             required
-            placeholder="Your Name & Family"
+            placeholder="आपले नाव व परिवार"
             class="w-full px-3p5 py-2p5 rounded-xl bg-FDF7EB border border-C6933A-45 font-sans text-12p5px text-3A1D12 placeholder-845937-60 focus-outline-none focus-border-6A121C"
           />
           <textarea
             id="guest-message"
             rows="2"
             required
-            placeholder="Write your heartfelt wedding wishes..."
+            placeholder="आपल्या मनःपूर्वक शुभेच्छा लिहा..."
             class="w-full px-3p5 py-2p5 rounded-xl bg-FDF7EB border border-C6933A-45 font-serif text-16px text-3A1D12 placeholder-845937-60 focus-outline-none focus-border-6A121C"
           ></textarea>
           <div class="pt-1 flex items-center justify-center gap-2p5">
@@ -1069,23 +1087,23 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
               type="submit"
               class="maroon-pill-btn flex-1 py-2p5 px-4 rounded-full text-white font-sans text-11px font-semibold tracking-0p14em uppercase cursor-pointer"
             >
-              Send Blessings
+              आशीर्वाद पाठवा
             </button>
             <button
               type="button"
               onclick="triggerPetalBurst(42)"
               class="px-4 py-2p5 rounded-full bg-F6E6CA border border-C6933A-55 text-5C2314 font-sans text-11px font-semibold tracking-0p1em uppercase cursor-pointer active-scale-95 transition-transform"
-              title="Shower Marigold Petals"
+              title="फुलांचा वर्षाव"
             >
-              Shower Petals
+              पुष्पवृष्टी
             </button>
           </div>
         </form>
 
         <div id="wishes-list" class="mt-5 pt-4 border-t border-C6933A-30 space-y-2p5 text-left max-h-40 overflow-y-auto">
           <div class="p-2p5 rounded-lg bg-FDF7EB-90 border border-C6933A-25">
-            <p class="font-serif italic text-15px text-3A1D12">“Wishing Puja &amp; Manish a lifetime of love, laughter, and togetherness!”</p>
-            <p class="font-sans text-10px font-semibold tracking-0p12em uppercase text-845937 mt-1">— Mahale &amp; Sonawane Parivar</p>
+            <p class="font-serif italic text-15px text-3A1D12">“पुजा आणि मनिष यांना सुखी, आनंदी व प्रेमळ सहजीवनाच्या मनःपूर्वक शुभेच्छा!”</p>
+            <p class="font-sans text-10px font-semibold tracking-0p12em uppercase text-845937 mt-1">— महाले व सोनवणे परिवार</p>
           </div>
         </div>
       </div>
@@ -1107,43 +1125,43 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
         </div>
 
         <p class="font-sans text-10px font-semibold tracking-0p28em uppercase text-E3C578 mb-4">
-          WITH GRATITUDE
+          कृतज्ञतापूर्वक
         </p>
 
         <p class="font-serif italic text-17p5px leading-relaxed text-FDF7EB-95 max-w-320px mx-auto mb-7">
-          We cordially invite you to be part of our journey and seek your presence and blessings for our new beginning.
+          मुहूर्त क्षणाचा पण नाती कायमची, आपला सहवास क्षणाचा पण आशीर्वाद कायमचा ।। या मनस्वी इच्छेने शुभमंगल प्रसंगी अगत्य येऊन वधू-वरास आशीर्वाद द्यावेत ही विनंती.
         </p>
 
         <div class="max-w-300px mx-auto mb-7 border border-E3C578-55 rounded-2xl px-4 py-3">
           <p class="font-serif italic text-16px leading-snug text-EFE0B9">
-            Kindly note: no gifts or presents will be accepted.<br />Your presence is our most precious gift.
+            कृपया कोणत्याही प्रकारचा आहेर स्विकारला जाणार नाही.<br />आपली उपस्थिती हाच अनमोल आहेर.
           </p>
         </div>
 
         <h2 class="font-ceremonial text-28px sm-text-31px tracking-0p07em font-semibold text-EFE0B9 mb-5">
-          PUJA <span class="font-serif italic font-normal text-E3C578">&amp;</span> MANISH
+          पुजा <span class="font-serif italic font-normal text-E3C578">&amp;</span> मनिष
         </h2>
 
         <div class="w-16 h-1px bg-E3C578-45 mx-auto mb-5"></div>
 
         <p class="font-sans text-12px tracking-0p05em text-FDF7EB-90">
-          Mr. Shashikant Mahale &bull; Chalisgaon &amp; Nashik
+          श्री. शशिकांत महाले &bull; चाळीसगांव व नाशिक
         </p>
 
         <p class="font-sans text-11px tracking-0p08em text-E3C578-85 mt-2">
-          Mahale &amp; Sonawane Families
+          महाले व सोनवणे परिवार
         </p>
 
         <div class="w-16 h-1px bg-E3C578-45 mx-auto my-5"></div>
-        <p class="font-sans text-10px font-semibold tracking-0p22em uppercase text-E3C578 mb-1p5">Contact</p>
+        <p class="font-sans text-10px font-semibold tracking-0p22em uppercase text-E3C578 mb-1p5">संपर्क</p>
         <p class="font-sans text-12px leading-relaxed text-FDF7EB-90">
-          New Fashion Tailors, Gandhi Chowk, Chalisgaon<br />
-          <a href="tel:+919272714808" class="underline">+91 92727 14808</a> &bull; <a href="tel:+919307741048" class="underline">+91 93077 41048</a>
+          न्यू फॅशन टेलर्स, गांधी चौक, चाळीसगांव<br />
+          <a href="tel:+919272714808" class="underline">+९१ ९२७२७ १४८०८</a> &bull; <a href="tel:+919307741048" class="underline">+९१ ९३०७७ ४१०४८</a>
         </p>
       </div>
       <!-- Developer credit -->
     <div class="dev-ticker">
-      <span>✦ Designed &amp; Developed by <strong>Sanket Mahale</strong> • <a href="tel:+919307741048">+91 93077 41048</a> ✦</span>
+      <span>✦ रचना व विकास: <strong>संकेत महाले</strong> • <a href="tel:+919307741048">+९१ ९३०७७ ४१०४८</a> ✦</span>
     </div>
     </footer>
   </main>
@@ -1418,12 +1436,13 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
     const minsEl = document.getElementById('cd-mins');
     const secsEl = document.getElementById('cd-secs');
 
+        const D = (n) => String(n).padStart(2, '0').replace(/\d/g, (x) => '०१२३४५६७८९'[x]);
     function updateCountdown() {
       const diff = Math.max(0, weddingDate - Date.now());
-      daysEl.textContent = String(Math.floor(diff / (1000 * 60 * 60 * 24))).padStart(2, '0');
-      hoursEl.textContent = String(Math.floor((diff / (1000 * 60 * 60)) % 24)).padStart(2, '0');
-      minsEl.textContent = String(Math.floor((diff / (1000 * 60)) % 60)).padStart(2, '0');
-      secsEl.textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, '0');
+      daysEl.textContent = D(Math.floor(diff / (1000 * 60 * 60 * 24)));
+      hoursEl.textContent = D(Math.floor((diff / (1000 * 60 * 60)) % 24));
+      minsEl.textContent = D(Math.floor((diff / (1000 * 60)) % 60));
+      secsEl.textContent = D(Math.floor((diff / 1000) % 60));
     }
     updateCountdown();
     setInterval(updateCountdown, 1000);
@@ -1475,7 +1494,7 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
 
     function openLightbox(src, caption) {
       lightboxImg.src = src;
-      lightboxCaption.textContent = caption || 'Manish & Puja';
+      lightboxCaption.textContent = caption || 'पुजा & मनिष';
       lightbox.classList.remove('hidden');
       lightbox.classList.add('flex');
     }
@@ -1489,7 +1508,5 @@ button{cursor:pointer;background-image:none}textarea{resize:vertical}
       if (e.key === 'Escape') closeLightbox();
     });
   </script>
-
-  
 </body>
 </html>
